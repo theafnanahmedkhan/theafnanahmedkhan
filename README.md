@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:080B0F,50:064E3B,100:080B0F&height=165&section=header&text=Afnan%20Ahmed%20Khan&fontSize=38&fontColor=F3F5F7&fontAlignY=42&desc=Junior%20Forward%20Deployed%20Engineer%20(FDE)%20%E2%80%A2%20Backend%20%26%20Full-Stack%20Systems&descSize=16&descColor=34D399&descAlignY=68" width="100%" alt="Afnan Ahmed Khan Header" />
+  <img src="header-banner.png" width="100%" alt="Afnan Ahmed Khan — Junior Forward Deployed Engineer (FDE)" />
 
   <br>
 
@@ -107,8 +107,6 @@
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=theafnanahmedkhan&bg_color=080B0F&color=E2E8F0&line=34D399&point=6EE7B7&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
-  <br><br>
-  <img src="https://github-readme-streak-stats.demolab.com?user=theafnanahmedkhan&background=0D1117&border=1F2937&ring=34D399&fire=34D399&currStreakLabel=34D399&sideNums=F3F5F7&currStreakNum=F3F5F7&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak" />
 </div>
 
 ---
